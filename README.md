@@ -73,7 +73,7 @@ python main.py train --config configs/example_ieee39.yaml --data outputs/ieee39/
 - `normalizers.pkl`：标准化器
 - `training_summary.json`
 
-检测器结构按论文实现为：`z_I` 两层卷积，`G` 两层全连接 `128-64`，融合层 256，再接 `d_G` 个并行二分类器。论文在 IEEE 39-bus 上也给出了 `epoch=500, batch=32, lr=0.001`。fileciteturn6file11
+检测器结构按论文实现为：`z_I` 两层卷积，`G` 两层全连接 `128-64`，融合层 256，再接 `d_G` 个并行二分类器。论文在 IEEE 39-bus 上也给出了 `epoch=500, batch=32, lr=0.001`。
 
 ## 4. 预测
 
