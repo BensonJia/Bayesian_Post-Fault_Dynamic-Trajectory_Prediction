@@ -1,0 +1,53 @@
+seed: 42
+system_frequency_hz: 60.0
+sampling_rate_hz: 60.0
+fault:
+  apply_time_s: 1.0
+  durations_s: [0.06, 0.08, 0.10, 0.12]
+  bus_ids: [4, 5, 6, 7, 8, 9]
+  xf: 0.0001
+  rf: 0.0
+trajectory:
+  t1_steps: 2
+  total_steps: 541
+  # Lower threshold to produce unstable labels on stressed IEEE9 contingencies.
+  unstable_angle_threshold_deg: 20.0
+operating_points:
+  scale_values: [0.95, 1.0, 1.05, 1.1, 1.15, 1.2, 1.25]
+network:
+  line_outage_ids: [null]
+generation:
+  max_warn_print: 20
+andes:
+  case: cases/wscc9.xlsx
+  addfile: null
+  generator_model: GENCLS
+  auto_add_gencls: true
+  gencls_m: 8.0
+  gencls_d: 2.0
+  output_dir: outputs/ieee9_unstable
+  save_raw_cases: false
+measurement_map:
+  bus_voltage: ["Bus", "v"]
+  bus_angle: ["Bus", "a"]
+  generator_p_candidates: ["Pe", "p", "P"]
+  generator_q_candidates: ["Qe", "q", "Q"]
+  load_p_candidates: ["p", "P", "Ppf", "p0"]
+  load_q_candidates: ["q", "Q", "Qpf", "q0"]
+model:
+  latent_dim: 256
+  inducing_points: 32
+  z_branch_channels: [64, 128]
+  g_branch_dims: [128, 64]
+  fusion_dim: 256
+training:
+  batch_size: 32
+  epochs_detector: 500
+  epochs_regressor: 100
+  learning_rate_detector: 0.001
+  learning_rate_regressor: 0.01
+  weight_decay: 1.0e-6
+  val_split: 0.1
+  num_workers: 0
+  beta_kl: 1.0e-4
+  device: cuda

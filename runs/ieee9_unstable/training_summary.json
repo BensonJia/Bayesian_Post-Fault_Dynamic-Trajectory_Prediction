@@ -1,0 +1,24 @@
+{
+  "data_stats": {
+    "n_samples": 168,
+    "n_stable": 42,
+    "n_unstable": 126
+  },
+  "detector": {
+    "val_loss": 0.000959180761128664
+  },
+  "stable_svdk": {
+    "val_loss": -0.8632816672325134,
+    "data_source": "stable_only"
+  },
+  "unstable_svdk": {
+    "val_loss": 0.3197011947631836,
+    "data_source": "unstable_only"
+  },
+  "correction_gen_2": {
+    "val_loss": -0.5087316036224365
+  },
+  "correction_gen_3": {
+    "val_loss": -0.9249208569526672
+  }
+}

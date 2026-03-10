@@ -1,0 +1,219 @@
+{
+  "split": "val",
+  "n_eval": 16,
+  "detector": {
+    "generator_label_acc": 1.0,
+    "generator_label_f1_micro": 1.0,
+    "generator_label_f1_macro": 1.0,
+    "system_stable_acc": 1.0,
+    "system_stable_f1": 1.0,
+    "system_stable_precision": 1.0,
+    "system_stable_recall": 1.0
+  },
+  "trajectory": {
+    "overall": {
+      "n_samples": 16,
+      "mae": 0.15780849754810333,
+      "rmse": 0.38355502486228943,
+      "gaussian_nll": -2.7983365058898926,
+      "coverage_95": 0.9976273148148148,
+      "avg_pred_var": 0.3634820580482483,
+      "by_variable": {
+        "delta": {
+          "n_samples": 16,
+          "mae": 0.31524044275283813,
+          "rmse": 0.5424284934997559,
+          "gaussian_nll": 0.25648993253707886,
+          "coverage_95": 0.9969907407407408,
+          "avg_pred_var": 0.7269637584686279
+        },
+        "omega": {
+          "n_samples": 16,
+          "mae": 0.00037653997424058616,
+          "rmse": 0.0005062456475570798,
+          "gaussian_nll": -5.85316276550293,
+          "coverage_95": 0.9982638888888888,
+          "avg_pred_var": 3.7523054174926074e-07
+        }
+      },
+      "by_generator": {
+        "gen_1": {
+          "n_samples": 16,
+          "mae": 0.30019840598106384,
+          "rmse": 0.6085137128829956,
+          "gaussian_nll": -2.4396443367004395,
+          "coverage_95": 0.9978587962962963,
+          "avg_pred_var": 0.9063877463340759
+        },
+        "gen_2": {
+          "n_samples": 16,
+          "mae": 0.09313922375440598,
+          "rmse": 0.19457216560840607,
+          "gaussian_nll": -2.9498531818389893,
+          "coverage_95": 0.999537037037037,
+          "avg_pred_var": 0.09740584343671799
+        },
+        "gen_3": {
+          "n_samples": 16,
+          "mae": 0.08008787035942078,
+          "rmse": 0.18219810724258423,
+          "gaussian_nll": -3.0055127143859863,
+          "coverage_95": 0.9954861111111111,
+          "avg_pred_var": 0.0866524875164032
+        }
+      }
+    },
+    "stable_true_subset": {
+      "n_samples": 6,
+      "mae": 0.14131823182106018,
+      "rmse": 0.27767670154571533,
+      "gaussian_nll": -2.791691541671753,
+      "coverage_95": 1.0,
+      "avg_pred_var": 0.16637520492076874,
+      "by_variable": {
+        "delta": {
+          "n_samples": 6,
+          "mae": 0.2823968231678009,
+          "rmse": 0.39269399642944336,
+          "gaussian_nll": 0.3557070195674896,
+          "coverage_95": 1.0,
+          "avg_pred_var": 0.3327502906322479
+        },
+        "omega": {
+          "n_samples": 6,
+          "mae": 0.0002396442723693326,
+          "rmse": 0.0003153612487949431,
+          "gaussian_nll": -5.939090251922607,
+          "coverage_95": 1.0,
+          "avg_pred_var": 1.637580453461851e-07
+        }
+      },
+      "by_generator": {
+        "gen_1": {
+          "n_samples": 6,
+          "mae": 0.1378391981124878,
+          "rmse": 0.27681002020835876,
+          "gaussian_nll": -2.8105967044830322,
+          "coverage_95": 1.0,
+          "avg_pred_var": 0.1649959683418274
+        },
+        "gen_2": {
+          "n_samples": 6,
+          "mae": 0.14352048933506012,
+          "rmse": 0.2781688868999481,
+          "gaussian_nll": -2.792954921722412,
+          "coverage_95": 1.0,
+          "avg_pred_var": 0.16718803346157074
+        },
+        "gen_3": {
+          "n_samples": 6,
+          "mae": 0.14259500801563263,
+          "rmse": 0.278049111366272,
+          "gaussian_nll": -2.7715234756469727,
+          "coverage_95": 1.0,
+          "avg_pred_var": 0.16694165766239166
+        }
+      }
+    },
+    "unstable_true_subset": {
+      "n_samples": 10,
+      "mae": 0.16770264506340027,
+      "rmse": 0.4348798990249634,
+      "gaussian_nll": -2.802324056625366,
+      "coverage_95": 0.9962037037037037,
+      "avg_pred_var": 0.481746107339859,
+      "by_variable": {
+        "delta": {
+          "n_samples": 10,
+          "mae": 0.3349466323852539,
+          "rmse": 0.6150127649307251,
+          "gaussian_nll": 0.19695965945720673,
+          "coverage_95": 0.9951851851851852,
+          "avg_pred_var": 0.9634917378425598
+        },
+        "omega": {
+          "n_samples": 10,
+          "mae": 0.0004586774157360196,
+          "rmse": 0.0005919322720728815,
+          "gaussian_nll": -5.80160665512085,
+          "coverage_95": 0.9972222222222222,
+          "avg_pred_var": 5.021140623284737e-07
+        }
+      },
+      "by_generator": {
+        "gen_1": {
+          "n_samples": 10,
+          "mae": 0.39761388301849365,
+          "rmse": 0.7392482757568359,
+          "gaussian_nll": -2.2170732021331787,
+          "coverage_95": 0.9965740740740741,
+          "avg_pred_var": 1.3512228727340698
+        },
+        "gen_2": {
+          "n_samples": 10,
+          "mae": 0.06291045248508453,
+          "rmse": 0.11893932521343231,
+          "gaussian_nll": -3.0439915657043457,
+          "coverage_95": 0.9992592592592593,
+          "avg_pred_var": 0.05553653836250305
+        },
+        "gen_3": {
+          "n_samples": 10,
+          "mae": 0.042583588510751724,
+          "rmse": 0.08201862126588821,
+          "gaussian_nll": -3.145906448364258,
+          "coverage_95": 0.9927777777777778,
+          "avg_pred_var": 0.038478951901197433
+        }
+      }
+    },
+    "sample_rmse": {
+      "min": 0.06841579079627991,
+      "median": 0.24942150712013245,
+      "max": 0.6593828797340393
+    }
+  },
+  "uncertainty_calibration": {
+    "nominal": [
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      0.95,
+      0.98,
+      0.99
+    ],
+    "empirical": [
+      0.7938078703703704,
+      0.8588541666666667,
+      0.9198688271604938,
+      0.9519868827160494,
+      0.9946759259259259,
+      0.9976273148148148,
+      0.9998263888888889,
+      0.9999807098765432
+    ]
+  },
+  "typical_samples": {
+    "stable_ids": [
+      3,
+      14
+    ],
+    "unstable_ids": [
+      4,
+      9
+    ]
+  },
+  "plot_files": {
+    "stable_samples": [
+      "runs\\ieee9_unstable\\eval_plots\\stable_sample_3.png",
+      "runs\\ieee9_unstable\\eval_plots\\stable_sample_14.png"
+    ],
+    "unstable_samples": [
+      "runs\\ieee9_unstable\\eval_plots\\unstable_sample_4.png",
+      "runs\\ieee9_unstable\\eval_plots\\unstable_sample_9.png"
+    ],
+    "calibration_curve": "runs\\ieee9_unstable\\eval_plots\\calibration_curve.png"
+  }
+}

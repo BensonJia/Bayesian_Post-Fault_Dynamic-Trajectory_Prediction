@@ -1,0 +1,18 @@
+{
+  "data_stats": {
+    "n_samples": 45,
+    "n_stable": 45,
+    "n_unstable": 0
+  },
+  "detector": {
+    "val_loss": 7.934032097978161e-09
+  },
+  "stable_svdk": {
+    "val_loss": 0.9837206602096558,
+    "data_source": "stable_only"
+  },
+  "unstable_svdk": {
+    "val_loss": 1.047713279724121,
+    "data_source": "all_samples_fallback"
+  }
+}
